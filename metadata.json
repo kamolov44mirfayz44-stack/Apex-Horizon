@@ -1,0 +1,6 @@
+{
+  "name": "Apex Horizon GP",
+  "description": "Realistik 3D poyga o'yini: 100 ta level, mashinalarni sotib olish va tyuning qilish, katta poygalar, kod orqali multiplayer va chempionat turnirlari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
